@@ -2,6 +2,8 @@
 
 Statyczna strona Zakładu Elektro-Instalacyjnego Wojciech Kumala (qmala.pl).
 
+**Status:** wersja robocza (WIP). Obecna strona produkcyjna jest w repo [Qmala-website](https://github.com/FabianAdrianW/Qmala-website).
+
 ## Edycja
 Strony HTML w katalogu głównym są generowane. Zmieniaj szablony i dane, potem przebuduj:
 
